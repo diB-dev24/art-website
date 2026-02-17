@@ -1,0 +1,86 @@
+<html>
+    <head>
+        <link href="./style.css" rel="stylesheet">
+
+         <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link href="https://fonts.googleapis.com/css2?family=Hachi+Maru+Pop&display=swap" rel="stylesheet">
+        <title>
+            Profile Page
+        </title>    
+    </head>
+    <body>
+        <!--
+        <div class="login-container">
+            <h1>Welcome!</h1>
+            <p>Please sign in to continue.</p>
+
+            <form action="#" method="POST">
+            <div class="input-group">
+                <label for="email">Email Address</label>
+                <input type="email" id="email" name="email" required placeholder="name@example.com">
+            </div>
+            <div class="input-group">
+                <label for="password">Password</label>
+                <input type="password" id="password" name="password" required placeholder="Enter your password">
+            </div>
+            <button type="submit" class="login-button">Sign In</button>
+            </form>
+            <div class="footer-links">
+                <a href="#">Forgot Password</a>
+                <span>|</span>
+                <a href="#">Create an Account</a>
+            </div>
+        </div>
+    -->
+    
+    
+    <div class="container">
+        <h1>Simple Store</h1>
+        <section id="login-section">
+            <h2>Sign In to Shop</h2>
+            <div id="login-form">
+                <input type="text" id="username" placeholder="Username (e.g., user)">
+                <input type="password" id="password" placeholder="Password (e.g., pass)">
+                <button onclick="handleLogin()">Sign In</button>
+                <p id="login-message" style="color: red;"></p>
+                <p>Use **user** and **pass** to log in for the demo</p>
+                
+            </div>
+        </section>
+
+        <section id="products-section" class="hidden">
+            <h2>Available Products</h2>
+            <p>Welcome, <strong id="logged-in-user"></strong>!</p>
+            <div class="product">
+                <span>**Product A** - $10.00</span>
+                <button onclick="addToBasket('Product A', 10.00)">Add to Basket</button>
+            </div>
+            <div class="product">
+                <span>**Product B** - $25.00</span>
+                <button onclick="addToBasket('Product B', 25.00)">Add to Basket</button>
+            </div>
+        </section>
+        <section id="basket-section" class="hidden">
+            <h2>Your Basket</h2>
+            <ul id="basket-list">
+                <li>Your basket is empty</li>
+            </ul>
+            <p>Total: $<span id="total-amount">0.00</span></p>
+            <div id="checkout-container" class="hidden">
+                <button onclick="showPayment()">Proceed to Payment</button>
+            </div>
+        </section>
+        <hr>
+        <section id="payment-section" class="hidden">
+            <h2>Payment</h2>
+            <p>You are about to pay **$<span id="payment-amount">0.00</span>** for the following items:</p>
+            <ul id="payment-summary-list"></ul>
+            <p style="color: red;">***NOTE: This is a simulation. No real money has been charged.***</p>
+            <button onclick="processPayment()">Complete Purchase</button>
+        </section>
+        <p id="status-message" style="margin-top: 20px; font-weight: bold"></p>
+    </div>
+     <script src="app.js"></script>
+    </body>
+</html>

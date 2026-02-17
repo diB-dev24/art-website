@@ -1,0 +1,213 @@
+/*menu settings*/
+
+#menu-toggle {
+    padding: 10px 20px;
+    font-size: 16px;
+    cursor: pointer;
+    background-color: #007bff;
+    color: white;
+    border: none;
+    border-radius: 5px;
+}
+
+#main-menu {
+    margin-top: 15px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    padding: 10px 0;
+} 
+
+/*List styling*/
+#main-menu ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+#main-menu li a {
+    display: block;
+    padding: 10px;
+    text-decoration: none;
+    color: #333;
+    transition: background-color 0.3s;
+}
+
+#main-menu li a:hover {
+    background-color: #f0f0f0;
+}
+
+/**
+.menu {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    display: none; /* Initially hide the menu *
+}
+.menu li {
+    padding: 10px;
+    border-bottom: 1px solid #ccc;
+}
+.toggle-button {
+    cursor: pointer;
+    padding: 10px;
+    background-color: #f0f0f0;
+    border: 1px solid #ccc;
+}
+.menu.active {
+    display: block; /* Show the menu when active 
+}
+*/
+
+.hidden {
+    display: none;
+}
+
+header {
+    background-color: #555;
+}
+
+body {
+    margin: 0;
+    /*overflow: hidden; /* Prevents scrollbars*/ 
+}
+.scroll-container {
+    display: flex;
+    width: 100%;
+    overflow: hidden; /* Hides the overflow */
+    position: relative;
+}
+.scroll-images {
+    display: flex;
+    animation: scroll 45s linear infinite; /* Animation for scrolling */
+}
+.scroll-images img {
+    width: 300px; /* Adjust the width of images */
+    height: auto; /* Maintain aspect ratio */
+}
+@keyframes scroll {
+    0% { transform: translateX(0); }
+    100% { transform: translateX(-100%); }
+}
+
+.login-container {
+    background-color: #ffffff; /*white background*/
+    padding: 40px;
+    border-radius: 8px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);/*subtle shadow for depth*/
+    width: 100%;
+    max-width: 400px;
+    text-align: center;
+}
+
+.login-container h1 {
+    color: #333;
+    margin-bottom: 5px;
+}
+
+.input-group {
+    text-align: left;
+    margin-bottom: 15px;
+}
+
+.input-group label {
+    display: block;
+    margin-bottom: 5px;
+    font-weight: 600;
+    color: #555;
+    font-size: 0.9em;
+}
+
+.input-group input {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    box-sizing: border-box;
+    font-size: 1em;
+}
+
+.login-button {
+    width: 100%;
+    padding: 12px;
+    background-color: #007bff;
+    color: white;
+    border: none;
+    border-radius: 4px;
+    font-size: 1.1em;
+    font-weight: bold;
+    cursor: pointer;
+    margin-top: 10px;
+    transition: background-color 0.3s ease;
+}
+
+.login-button:hover {
+    background-color: #0056b3;
+}
+
+.footer-links {
+    margin-top: 25px;
+    font-size: 0.9em;
+}
+
+.footer-links a {
+    color: #007bff;
+    text-decoration: none;
+    transition: color 0.3em ease;
+}
+
+.footer-links a:hover {
+    text-decoration: underline;
+    color: #0056b3;
+}
+
+.footer-links span {
+    margin: 0 10px;
+    color: #ccc;
+}
+
+.container {
+    max-width: 900px;
+    margin: auto;
+    padding: 20px;
+}
+
+.product-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 20px;
+
+}
+
+.product-card {
+    background-color: #ffffff;
+    border: 1px solid #dee2e6;
+    border-radius: 8px;
+    padding: 20px;
+    text-align: center;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.05);
+    transition: transform o.2s, box-shadow 0.2s;
+    cursor: pointer;
+}/*shows its clickable*/
+
+.product-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 6px 12px rgba(0, 0, 0, 0.1);
+}
+.product-card p {
+        font-size: 1.8em;
+        font-weight: bold;
+        color: #28a745; /*green for price*/
+        margin: 10px 0;
+}
+
+.action-text {
+        color: #6c757d;
+        font-size: 0.9em;
+        font-style: italic;
+}
+
+/*Hidden input to hold the sign-in page code*/
+
+#signInCodeContainer {
+    display: none;
+}

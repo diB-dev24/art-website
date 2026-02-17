@@ -1,0 +1,39 @@
+<html>
+    <head>
+        <link href="./style.css" rel="stylesheet">
+
+         <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link href="https://fonts.googleapis.com/css2?family=Hachi+Maru+Pop&display=swap" rel="stylesheet">
+        <title>
+            Custom Photo
+        </title>    
+    </head>
+
+    <body>
+    
+        <h1><div>Custom Photo</div></h1>
+
+        <div class="controls"> 
+            <input type="file" id="imageloader" accept="image/*">
+            <label for="colourLevel"> Colour Levels (6-24):</label>
+            <input type="range" id="colourLevel" min="6" max="24" value="12" step="1">
+            <span id="colourLevel">12
+            </span>
+            <button onclick="processImage()">Process Image</button>
+        </div>
+
+        <div class="canvas-container">
+            <div>
+                <h3>Posterized Image</h3>
+                <canvas id="posterizedCanvas"></canvas>
+            </div>
+            <div>
+                <h3>Outline Image (Edge detection)</h3>
+                <canvas id="outlineCanvas"></canvas>
+            </div>
+        </div>
+
+        <script src="app.js"></script>
+    </body>
+</html>

@@ -1,0 +1,96 @@
+<DOCTYPE html>
+    <html lang="en">
+        <head>          
+            <link href="./style.css" rel="stylesheet">
+
+        <!--link elements for Google fonts and other metadata-->
+
+            <link rel="preconnect" href="https://fonts.googleapis.com">
+            <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+            <link href="https://fonts.googleapis.com/css2?family=Hachi+Maru+Pop&display=swap" rel="stylesheet">
+            
+            <title>
+                ||HOMEPAGE||
+            </title>
+        
+        </head>
+        <body>
+             <!--menu here--> 
+        <header>
+            <table class="logo">
+                <tbody>
+                    <tr>
+                        <td class="headerlogo">
+                            <div class="headerimage">
+                                <img src= "image.jpg" alt="logo"/>
+                            </div>
+                        </td>
+                        <td class="headermenu" width="10%">
+                            <button id="menu-toggle" onclick="toggleMenu()">Menu</button>
+                            <nav id="main-menu" class="hidden">
+                            <ul class="menu" id="mainmenu">
+                                <li class="home"><a href="./index.html">Home</a></li>
+                                <li class="profile"><a href="./profile.html">Profile</a></li>
+                                <li class="custom-photo"><a href="./custom-photo.html">Custom Photo</a></li>
+                                <li class="services"><a href="./services.html">Services</a></li>
+                                <li class="aboutus"><a href="#aboutus">About Us</a></li>
+                                <li class="contacts"><a href="#contacts">Contacts</a></li>
+                            </ul>
+                            </nav>
+                            <script>
+                                function toggleMenu() {
+                                    const menu = document.getElementById('main-Menu');
+                                    menu.classList.toggle('hidden');
+                                    console.log('menu visibility toggled.')
+                                }
+                            </script>
+                        </td>    
+                    </tr>
+                </tbody>
+            </table>
+
+        <br>
+        <br>
+        <div class="scroll-container">
+        <div class="scroll-images">
+            <img src="image1.jpg" alt="Image 1">
+            <img src="image2.jpg" alt="Image 2">
+            <img src="image3.jpg" alt="Image 3">
+            <img src="image4.jpg" alt="Image 4">
+            <img src="image1.jpg" alt="Image 1"> <!-- Repeat for infinite effect -->
+            <img src="image2.jpg" alt="Image 2">
+            <img src="image3.jpg" alt="Image 3">
+            <img src="image4.jpg" alt="Image 4">
+        </div>
+        </div>
+        </header>
+        <br>
+        <br>
+        <section class="custom-photo">
+            <h2>Customize your Paint-by-Numbers</h2>
+            <p>Get your photo customized into a paint-by-numbers to make your own canvas painting. Perfect for personal art projects, gifts and more.</p>
+            <br>
+            <p>Upload your photo <a href="./custom-photo.html">here</a>.</p>
+        </section>
+        <section class="products">
+            <div class="favourites">
+                <img src="favourite1.jpg" alt="favourite 1">
+                <img src="favourite2.jpg" alt="favourite 2">
+                <img src="favourite3.jpg" alt="favourite 3">
+            </div>
+        </section>
+        <section class="aboutus">
+            <h2>About Us</h2>
+            <p>We are an art company commited to providing the best quality service in providing solutions to your graphic queries. We offer sericices in murals, paintings, sculptures, environmental conservation projects, among others.</p>
+            <p>We are always up for a challenge!</p>
+        </section>
+        <section class="contacts">
+            <ul>
+                <li>Email: info@nzurisanaa.com</li>
+                <li>Phone: +447917847169 UK/ +254702994013 KE</li>
+                <li><a href="https://www.instagram.com/deebo_art/?hl=en" target="_blank">Instagram Profile</a></li>
+            </ul>
+        </section>
+         <script src="app.js"></script>
+        </body>
+    </html>
